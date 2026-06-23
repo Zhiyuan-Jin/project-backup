@@ -1,0 +1,11 @@
+# jgit or so is buggy, so we have to specify * at the top of the file
+*
+!Makefile
+!.gitignore
+!.gitattributes
+!.bazelrc
+!.bazelversion
+!src/*
+!BUILD.bazel
+!WORKSPACE.bazel
+bazel*

@@ -1,0 +1,122 @@
+[56][      debug] Loading models took 93.918ms
+[57][      debug] Sqlite write daemon: starting up
+[57][      debug] Sqlite write daemon: set up complete, waiting for connections
+[56][environment] CWD = /eist26l07pe01-exercise
+[56][environment] No .inferconfig file found
+[56][environment] Project root = /eist26l07pe01-exercise
+[56][environment] INFER_ARGS =   @/tmp/args.tmp.345b76
+[56][environment] command line arguments:   infer run -- javac
+[56][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java
+[56][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java
+[56][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java
+[56][environment] Available memory at startup: 14213 MB
+[56][environment] Active checkers: self-in-block (C/C++/ObjC), starvation (C/C++/ObjC, Java), uninit (C/C++/ObjC), siof (C/C++/ObjC), dotnet-resource-leak (C#/.Net), racerd (C/C++/ObjC, Java), liveness (C/C++/ObjC), inefficient-keyset-iterator (Java), fragment-retains-view (Java), biabduction (C/C++/ObjC, Java, C#/.Net)
+[56][environment] Scheduler: file
+[56][environment] Cores used: 16
+[56][environment] Infer version v1.1.0
+[56][environment] Copyright 2009 - present Facebook. All Rights Reserved.
+[56][environment] 
+[56][   progress] Capturing in javac mode...
+[56][      debug] Current working directory: '/eist26l07pe01-exercise'
+[56][      debug] Trying to execute: javac '-J-Duser.language=en' '@/eist26l07pe01-exercise/infer-out/tmp/javac_args.tmp.a8878d' 2>'/eist26l07pe01-exercise/infer-out/tmp/javac.tmp.16d488.out'
+[56][      debug] *** Success. Logs:
+[56][      debug] Translating 3 source files (3 classes)
+[56][      debug] done capturing all files
+[56][      debug] GC stats for capture:
+[56][      debug]   minor_words: 1.9641e+06
+[56][      debug]   promoted_words: 314723
+[56][      debug]   major_words: 331146
+[56][      debug]   minor_collections: 2
+[56][      debug]   major_collections: 0
+[56][      debug]   compactions: 0
+[56][      debug]   top_heap_words: 1006592
+[56][      debug]   
+[56][environment] Parallel jobs: 16
+[56][   progress] Found 3 source files to analyze in /eist26l07pe01-exercise/infer-out
+[89][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java starting
+[90][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java starting
+[91][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[90][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java DONE
+[91][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[89][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java DONE
+[56][      debug] Backend stats:
+[56][      debug]   summary_file_try_load= 98
+[56][      debug]   summary_read_from_disk= 5
+[56][      debug]   summary_cache_hits= 300 (75%)
+[56][      debug]   summary_cache_misses= 98
+[56][      debug]   ondemand_procs_analyzed= 13
+[56][      debug]   ondemand_local_cache_hits= 123 (79%)
+[56][      debug]   ondemand_local_cache_misses= 32
+[56][      debug]   proc_locker_lock_time_user= 0.00000000
+[56][      debug]   proc_locker_lock_time_sys= 0.00000000
+[56][      debug]   proc_locker_lock_time_wall= 0.00000000
+[56][      debug]   proc_locker_unlock_time_user= 0.00000000
+[56][      debug]   proc_locker_unlock_time_sys= 0.00000000
+[56][      debug]   proc_locker_unlock_time_wall= 0.00000000
+[56][      debug]   restart_scheduler_useful_time_user= 0.00000000
+[56][      debug]   restart_scheduler_useful_time_sys= 0.00000000
+[56][      debug]   restart_scheduler_useful_time_wall= 0.00000000
+[56][      debug]   restart_scheduler_total_time_user= 0.00000000
+[56][      debug]   restart_scheduler_total_time_sys= 0.00000000
+[56][      debug]   restart_scheduler_total_time_wall= 0.00000000
+[56][      debug]   
+[56][      debug] GC stats for backend_stats.gc_stats_add.:
+[56][      debug]   minor_words: 9.01936e+06
+[56][      debug]   promoted_words: 175135
+[56][      debug]   major_words: 205387
+[56][      debug]   minor_collections: 10
+[56][      debug]   major_collections: 1
+[56][      debug]   compactions: 0
+[56][      debug]   top_heap_words: 16558592
+[56][      debug]   
+[56][      debug] GC stats for backend_stats.gc_stats_max.:
+[56][      debug]   minor_words: 4.14511e+06
+[56][      debug]   promoted_words: 67619
+[56][      debug]   major_words: 83067
+[56][      debug]   minor_collections: 5
+[56][      debug]   major_collections: 1
+[56][      debug]   compactions: 0
+[56][      debug]   top_heap_words: 1157632
+[56][      debug]   
+[56][      debug] Average over 16 processes
+[56][      debug] GC stats for backend_stats.gc_stats_average.:
+[56][      debug]   minor_words: 563710
+[56][      debug]   promoted_words: 10945.9
+[56][      debug]   major_words: 12836.7
+[56][      debug]   minor_collections: 0
+[56][      debug]   major_collections: 0
+[56][      debug]   compactions: 0
+[56][      debug]   top_heap_words: 1034912
+[56][      debug]   
+[56][      debug] Analysis phase finished in 180ms
+[56][      debug] backend_stats.scheduler_process_analysis_time_user= 0.00475400
+[56][      debug] backend_stats.scheduler_process_analysis_time_sys= 0.04296800
+[56][      debug] backend_stats.scheduler_process_analysis_time_wall= 0.17977820
+[56][      debug] GC stats for analysis_scheduler:
+[56][      debug]   minor_words: 934873
+[56][      debug]   promoted_words: 45201
+[56][      debug]   major_words: 53907
+[56][      debug]   minor_collections: 1
+[56][      debug]   major_collections: 2
+[56][      debug]   compactions: 1
+[56][      debug]   top_heap_words: 1157632
+[56][      debug]   
+[56][      debug] GC stats for report:
+[56][      debug]   minor_words: 3984
+[56][      debug]   promoted_words: 0
+[56][      debug]   major_words: 0
+[56][      debug]   minor_collections: 0
+[56][      debug]   major_collections: 0
+[56][      debug]   compactions: 0
+[56][      debug]   top_heap_words: 1157632
+[56][      debug]   
+[56][      debug] GC stats for main_process_full:
+[56][      debug]   minor_words: 4.57211e+06
+[56][      debug]   promoted_words: 536515
+[56][      debug]   major_words: 1.08768e+06
+[56][      debug]   minor_collections: 8
+[56][      debug]   major_collections: 4
+[56][      debug]   compactions: 2
+[56][      debug]   top_heap_words: 1157632
+[56][      debug]   
+[57][      debug] Sqlite write daemon: terminating

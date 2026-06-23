@@ -1,0 +1,56 @@
+package de.tum.in.ase.eist;
+
+import java.util.List;
+
+public class UserService {
+    private List<User> users;
+
+    private AuthenticationService authenticationService;
+    private DiscussionService discussionService;
+
+    public UserService(List<User> users) {
+        this.users = users;
+    }
+
+    public void setAuthenticationService(AuthenticationService authenticationService) {
+        this.authenticationService = authenticationService;
+    }
+
+    public void setDiscussionService(DiscussionService discussionService) {
+        this.discussionService = discussionService;
+    }
+
+    /*
+    Make sure to adapt the deleteUser() method to use the other microservices.
+    While the UserService microservice won't have a direct access to the userTokens (as in the monolith implementation),
+    the class has a reference to the AuthenticationService which exposes equivalent methods. Similarly,
+    the DiscussionService can be used for deleting the comments posted by the users.
+
+     */
+    public void registerUser(String username, String password) {
+        if (!users.stream().filter(user -> user.getUsername().equals(username)).findFirst().isEmpty()) {
+            return;
+        }
+        User user = new User(username, password);
+        users.add(user);
+
+    }
+
+    public void deleteUser(String username, Long token) {
+        // TODO Part 1: Implement User Service
+        if (!authenticationService.isAuthenticated(username, token)) {
+            return;
+        }
+        discussionService.deleteUserComments(username);
+        users.removeIf(user -> user.getUsername().equals(username));
+        authenticationService.deauthenticateUser(username);
+    }
+
+    public User getUser(String username) {
+        var optionalUser = users.stream().filter(user -> user.getUsername().equals(username)).findFirst();
+        if (optionalUser.isEmpty()) {
+            return null;
+        }
+        return optionalUser.get();
+    }
+}

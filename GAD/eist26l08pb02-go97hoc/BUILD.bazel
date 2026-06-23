@@ -1,0 +1,16 @@
+java_library(
+    name = "movie",
+    srcs = ["src/main/java/Movie.java"],
+    deps = [
+        "//src/main/java/math:date_of_birth",
+    ],
+)
+
+java_binary(
+    name = "fsk_checker",
+    srcs = ["src/main/java/Main.java"],
+    main_class = "Main",
+    deps = [
+        ":movie",
+    ],
+)
